@@ -1,4 +1,4 @@
-Tarea 3 - Banco
+Proyecto Final -Banco 
 *Integrantes
 - Cassandra Aguirre Cruz
 - Kevin Jafet Maqueda Juarez

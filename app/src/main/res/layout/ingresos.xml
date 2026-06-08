@@ -57,12 +57,14 @@
                     android:textSize="18sp" />
 
                 <EditText
+                    android:id="@+id/et_profesion"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="@string/ocupacion"
                     android:inputType="text" />
 
                 <EditText
+                    android:id="@+id/et_ingreso_mensual"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="@string/ingreso_mensual"

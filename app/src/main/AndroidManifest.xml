@@ -9,7 +9,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.Light.NoActionBar">
 
-        <!-- DatosActivity es la pantalla principal -->
+
         <activity
             android:name=".DatosActivity"
             android:exported="true">
@@ -22,6 +22,7 @@
         <activity android:name=".MainActivity" />
         <activity android:name=".DomicilioActivity" />
         <activity android:name=".IngresosActivity" />
+        <activity android:name=".ResumenActivity" android:exported="false" />
 
     </application>
 

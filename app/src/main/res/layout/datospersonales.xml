@@ -57,16 +57,18 @@
                     android:textSize="18sp" />
 
                 <EditText
+                    android:id="@+id/et_nombre"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="@string/nombre"
                     android:inputType="textPersonName" />
 
                 <EditText
+                    android:id="@+id/et_telefono"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="@string/apellidos"
-                    android:inputType="textPersonName" />
+                    android:hint="@string/telefono"
+                    android:inputType="phone" />
 
                 <EditText
                     android:layout_width="match_parent"

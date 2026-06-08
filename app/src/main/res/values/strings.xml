@@ -3,15 +3,15 @@
     <string name="open">Abrir menú</string>
     <string name="close">Cerrar menú</string>
 
-    <!-- Títulos de Actividades -->
+
     <string name="title_main">Banco App</string>
     <string name="title_datos">Datos Personales</string>
     <string name="title_domicilio">Domicilio</string>
     <string name="title_ingresos">Ingresos</string>
 
-    <!-- Etiquetas y Formulario -->
     <string name="registro">Registro</string>
     <string name="nombre">Nombre</string>
+    <string name="telefono">Teléfono</string>
     <string name="apellidos">Apellidos</string>
     <string name="fecha_nacimiento">Fecha de nacimiento</string>
     <string name="correo">Correo electrónico</string>
@@ -23,12 +23,22 @@
     <string name="ingreso_mensual">Ingreso mensual</string>
     <string name="gastos_mensuales">Gastos mensuales</string>
 
-    <!-- Botones -->
     <string name="btn_continuar">Continuar</string>
     <string name="btn_finalizar">Finalizar</string>
 
-    <!-- Menús -->
     <string name="menu_ayuda">Ayuda</string>
     <string name="menu_configuracion">Configuración</string>
     <string name="menu_salir">Salir</string>
+
+    <string name="resumen_titulo">Confirmación de Datos Bancarios</string>
+    <string name="resumen_datos_personales">Datos Personales</string>
+    <string name="resumen_nombre">Nombre: %1$s</string>
+    <string name="resumen_telefono">Teléfono: %1$s</string>
+    <string name="resumen_domicilio">Domicilio</string>
+    <string name="resumen_calle">Calle y Nro: %1$s</string>
+    <string name="resumen_cp">Código Postal: %1$s</string>
+    <string name="resumen_financiera">Información Financiera</string>
+    <string name="resumen_ingreso">Ingreso Mensual: $%1$s</string>
+    <string name="resumen_profesion">Profesión: %1$s</string>
+    <string name="btn_guardar">Validar y Guardar Información</string>
 </resources>
